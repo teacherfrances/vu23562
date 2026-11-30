@@ -270,7 +270,7 @@
     {
       "repo": "vu23562lesson7foundphone",
       "url": "https://teacherfrances.github.io/vu23562lesson7foundphone/",
-      "title": "Santa's lost phone · Lesson 7",
+      "title": "Santa's lost phone · Lesson 7 · Christmas revision",
       "lesson": 7,
       "kind": "phone",
       "created": "2026-11-26"
@@ -338,7 +338,31 @@
       "lesson": null,
       "kind": "board",
       "created": "2026-11-28"
+    },
+    {
+      "repo": "vu23562rollthebauble",
+      "url": "https://teacherfrances.github.io/vu23562rollthebauble/",
+      "title": "Roll the Bauble! VU23562 Christmas speaking game",
+      "lesson": null,
+      "kind": "game",
+      "created": "2026-11-30"
+    },
+    {
+      "repo": "vu23562snaphappy",
+      "url": "https://teacherfrances.github.io/vu23562snaphappy/",
+      "title": "Snap Happy · VU23562 Explore community services",
+      "lesson": null,
+      "kind": "game",
+      "created": "2026-11-30"
+    },
+    {
+      "repo": "vu23562snaphappydeck",
+      "url": "https://teacherfrances.github.io/vu23562snaphappydeck/",
+      "title": "VU23562 Lesson 7: Snap Happy campus photo hunt",
+      "lesson": null,
+      "kind": "deck",
+      "created": "2026-11-30"
     }
   ],
-  "updated": "2026-11-30T00:25Z"
+  "updated": "2026-11-30T23:27Z"
 }
